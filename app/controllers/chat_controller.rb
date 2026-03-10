@@ -1,7 +1,7 @@
 class ChatController < ApplicationController
   def ask
     client = OpenAI::Client.new(
-      access_token: ''
+      access_token: ENV['OPENAI_API_KEY']
     )
 
     response = client.chat(
