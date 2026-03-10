@@ -1,0 +1,33 @@
+<h1>Login</h1>
+
+<%= form_with url: login_path, method: :post do |f| %>
+
+  <div>
+    <%= label_tag :email, "Email" %><br>
+    <%= text_field_tag :email %>
+  </div>
+
+  <br>
+
+  <div>
+    <%= label_tag :password, "Password" %><br>
+    <%= password_field_tag :password %>
+  </div>
+
+  <br>
+
+  <div>
+    <%= submit_tag "Login" %>
+  </div>
+
+<% end %>
+
+<style>
+form {
+  width: 300px;
+}
+input {
+  width: 100%;
+  padding: 8px;
+}
+</style>
