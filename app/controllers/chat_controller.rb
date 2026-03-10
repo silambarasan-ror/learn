@@ -1,7 +1,7 @@
 class ChatController < ApplicationController
   def ask
     client = OpenAI::Client.new(
-      access_token: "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"
+      access_token: ''
     )
 
     response = client.chat(
