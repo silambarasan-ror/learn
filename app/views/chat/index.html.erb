@@ -1,0 +1,12 @@
+<h1>Ask the AI</h1>
+
+<%= form_with url: chat_ask_path, method: :post, local: true do %>
+  <%= label_tag :question, "Your Question:" %><br>
+  <%= text_field_tag :question, params[:question], size: 80 %><br><br>
+  <%= submit_tag "Ask AI" %>
+<% end %>
+
+<% if @answer.present? %>
+  <h2>AI Response:</h2>
+  <p><%= @answer %></p>
+<% end %>

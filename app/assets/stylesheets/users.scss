@@ -1,0 +1,71 @@
+// Place all the styles related to the Users controller here.
+// They will automatically be included in application.css.
+// You can use Sass (SCSS) here: https://sass-lang.com/
+/* users.scss */
+
+/* Table styling */
+.users-table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.users-table th,
+.users-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Header styling */
+.users-table thead th {
+  background-color: #87CEEB; /* skyblue */
+  color: #fff;
+  text-transform: uppercase;
+}
+
+/* Striped rows */
+.users-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Hover effect */
+.users-table tbody tr:hover {
+  background-color: #e6f7ff;
+}
+
+/* Buttons */
+.btn {
+  padding: 5px 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 0.9rem;
+  display: inline-block;
+}
+
+.btn.show {
+  background-color: #3498db;
+}
+
+.btn.edit {
+  background-color: #f39c12;
+}
+
+.btn.delete {
+  background-color: #e74c3c;
+}
+
+/* Optional: responsive table */
+@media (max-width: 768px) {
+  .users-table {
+    width: 100%;
+    font-size: 0.9rem;
+  }
+  .users-table th,
+  .users-table td {
+    padding: 8px;
+  }
+}

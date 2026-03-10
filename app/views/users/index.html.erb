@@ -1,0 +1,28 @@
+
+<%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+
+<%= link_to "New", new_user_path %>
+<%= link_to "Logout", logout_path, data: { confirm: "Are you sure you want to logout?" } %>
+<table class="users-table">
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Age</th>
+      <th colspan="3">Actions</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <% @users.each do |user| %>
+      <tr>
+        <td><%= user.name %></td>
+        <td><%= user.email %></td>
+        <td><%= user.age %></td>
+        <td><%= link_to "Show", user, class: "btn show" %></td>
+        <td><%= link_to "Edit", edit_user_path(user), class: "btn edit" %></td>
+        <td><%= link_to "Destroy", user, method: :delete, data: { confirm: "Are you sure?" }, class: "btn delete" %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
